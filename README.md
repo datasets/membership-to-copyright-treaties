@@ -1,6 +1,8 @@
 <a className="gh-badge" href="https://datahub.io/core/membership-to-copyright-treaties"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-This data provides the details of the membership by states to WIPO administered treaties on the subject matter of copyright, namely:
+182 states are bound by the Berne Convention, the 1886 copyright treaty, more than any other treaty run by the World Intellectual Property Organization. Signatures, ratifications, accessions and entry-into-force dates by country for 17 WIPO treaties on copyright, patents, trademarks and designs.
+
+The treaties covered:
 
 * Beijing Treaty on Audiovisual Performances
 * Berne Convention

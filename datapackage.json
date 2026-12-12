@@ -1,7 +1,7 @@
 {
-  "title": "Membership to Copyright Treaties",
+  "title": "Membership of Copyright and Other WIPO Treaties",
   "name": "membership-to-copyright-treaties",
-  "description": "",
+  "description": "182 states are bound by the Berne Convention, the 1886 copyright treaty, more than any other treaty run by the World Intellectual Property Organization. Signatures, ratifications, accessions and entry-into-force dates by country for 17 WIPO treaties on copyright, patents, trademarks and designs.",
   "licenses": [
     {
       "name": "ODC-PDDL-1.0",
@@ -62,5 +62,145 @@
     "refresh": "annual",
     "workflow": ".github/workflows/actions.yml"
   },
-  "status": "monitored"
+  "status": "monitored",
+  "views": [
+    {
+      "name": "parties-by-treaty",
+      "title": "The Berne copyright convention binds 182 states, the most of any WIPO treaty",
+      "description": "Parties for which each treaty is in force. Three treaties not in force for any party in the data (Washington, Riyadh and the 2024 treaty on genetic resources) are left out.",
+      "resources": [
+        "membership-to-copyright-treaties"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 440,
+        "transform": [
+          {
+            "filter": "isValid(datum['Entry Into Force Date']) && datum['Entry Into Force Date'] !== ''"
+          },
+          {
+            "lookup": "Treaty",
+            "from": {
+              "data": {
+                "values": [
+                  {
+                    "Treaty": "Berne",
+                    "label": "Berne Convention (copyright)"
+                  },
+                  {
+                    "Treaty": "Paris",
+                    "label": "Paris Convention (industrial property)"
+                  },
+                  {
+                    "Treaty": "Marrakesh",
+                    "label": "Marrakesh Treaty (books for blind readers)"
+                  },
+                  {
+                    "Treaty": "WIPO Copyright Treaty (WCT)",
+                    "label": "WIPO Copyright Treaty"
+                  },
+                  {
+                    "Treaty": "WIPO Performances and Phonograms Treaty (WPPT)",
+                    "label": "Performances and Phonograms Treaty"
+                  },
+                  {
+                    "Treaty": "Rome",
+                    "label": "Rome Convention (performers)"
+                  },
+                  {
+                    "Treaty": "Beijing",
+                    "label": "Beijing Treaty (audiovisual performers)"
+                  },
+                  {
+                    "Treaty": "Phonograms",
+                    "label": "Phonograms Convention"
+                  },
+                  {
+                    "Treaty": "Singapore",
+                    "label": "Singapore Treaty (trademarks)"
+                  },
+                  {
+                    "Treaty": "Trademark",
+                    "label": "Trademark Law Treaty"
+                  },
+                  {
+                    "Treaty": "Patent",
+                    "label": "Patent Law Treaty"
+                  },
+                  {
+                    "Treaty": "Nairobi",
+                    "label": "Nairobi Treaty (Olympic symbol)"
+                  },
+                  {
+                    "Treaty": "Brussels",
+                    "label": "Brussels Convention (satellite signals)"
+                  },
+                  {
+                    "Treaty": "Madrid",
+                    "label": "Madrid Agreement (false indications of source)"
+                  }
+                ]
+              },
+              "key": "Treaty",
+              "fields": [
+                "label"
+              ]
+            }
+          },
+          {
+            "calculate": "isValid(datum.label) ? datum.label : datum.Treaty",
+            "as": "treaty_name"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "count",
+                "as": "parties"
+              }
+            ],
+            "groupby": [
+              "treaty_name"
+            ]
+          }
+        ],
+        "mark": {
+          "type": "bar",
+          "color": "#111827"
+        },
+        "encoding": {
+          "y": {
+            "field": "treaty_name",
+            "type": "nominal",
+            "sort": "-x",
+            "axis": {
+              "title": null,
+              "labelLimit": 320
+            }
+          },
+          "x": {
+            "field": "parties",
+            "type": "quantitative",
+            "axis": {
+              "title": "Parties with the treaty in force",
+              "format": ",.0f"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "treaty_name",
+              "type": "nominal",
+              "title": "Treaty"
+            },
+            {
+              "field": "parties",
+              "type": "quantitative",
+              "title": "Parties in force",
+              "format": ",.0f"
+            }
+          ]
+        }
+      }
+    }
+  ]
 }
