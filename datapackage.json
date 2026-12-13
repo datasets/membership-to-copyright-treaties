@@ -1,7 +1,7 @@
 {
   "title": "Membership of Copyright and Other WIPO Treaties",
   "name": "membership-to-copyright-treaties",
-  "description": "182 states are bound by the Berne Convention, the 1886 copyright treaty, more than any other treaty run by the World Intellectual Property Organization. Signatures, ratifications, accessions and entry-into-force dates by country for 17 WIPO treaties on copyright, patents, trademarks and designs.",
+  "description": "182 states are bound by the Berne Convention, the 1886 copyright treaty, more than any of the 16 other treaties run by the World Intellectual Property Organization in this list. Signatures, ratifications, accessions and entry-into-force dates by country for 17 WIPO treaties on copyright, patents, trademarks and designs.",
   "licenses": [
     {
       "name": "ODC-PDDL-1.0",
@@ -66,7 +66,7 @@
   "views": [
     {
       "name": "parties-by-treaty",
-      "title": "The Berne copyright convention binds 182 states, the most of any WIPO treaty",
+      "title": "The Berne copyright convention binds 182 states, the most of the 17 WIPO treaties here",
       "description": "Parties for which each treaty is in force. Three treaties not in force for any party in the data (Washington, Riyadh and the 2024 treaty on genetic resources) are left out.",
       "resources": [
         "membership-to-copyright-treaties"
