@@ -12,7 +12,7 @@
   "sources": [
     {
       "name": "World Intellectual Property Organization",
-      "path": "http://wipo.int/treaties/en/",
+      "path": "https://www.wipo.int/treaties/en/",
       "title": "World Intellectual Property Organization"
     }
   ],
@@ -59,7 +59,7 @@
   ],
   "upkeep": {
     "mode": "living",
-    "refresh": "annual",
+    "refresh": "monthly",
     "workflow": ".github/workflows/actions.yml"
   },
   "status": "monitored",

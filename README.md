@@ -24,9 +24,9 @@ The treaties covered:
 
 ## Data
 
-The data is taken from the tables found on WIPO’s website, it’s free and can be viewed for each treaty individually from [this link](https://wipo.int/treaties/en/).
+The data comes from the list of contracting parties WIPO publishes for each treaty, linked from [its treaties page](https://www.wipo.int/treaties/en/). Countries are named as WIPO names them now.
 
-Note that WIPO administers other intellectual property treaties that cover subject matter outside copyright (e.g. trademarks) which are not included in this data package.
+These are the treaties WIPO lists under intellectual property protection. Its registration and classification treaties, such as the Patent Cooperation Treaty and the Madrid system for trademarks, are not included.
 
 ## Automation
 Up-to-date (auto-updates every month) membership-to-copyright-treaties dataset could be found on the datahub.io: https://datahub.io/core/membership-to-copyright-treaties
